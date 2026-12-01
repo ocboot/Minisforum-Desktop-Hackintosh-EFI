@@ -1,0 +1,49 @@
+{
+  "repo": "Minisforum-Desktop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "AMD",
+  "device_type": "Desktop",
+  "display_name": "Minisforum Desktop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Minisforum Desktop (4 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "desktop",
+    "amd",
+    "minisforum"
+  ],
+  "models": [
+    {
+      "rel": "台式机/AMD/铭凡MinisForum/BD790i",
+      "slug": "minisforum-bd790i-efi",
+      "title_en": "Minisforum BD790i ITX Motherboard",
+      "folder": "Minisforum-BD790i-ITX-Motherboard",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/铭凡MinisForum/HX90G",
+      "slug": "minisforum-neptune-hx90g-efi",
+      "title_en": "Minisforum Neptune HX90G Mini PC",
+      "folder": "Minisforum-Neptune-HX90G-Mini-PC",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/铭凡MinisForum/UM480XT",
+      "slug": "minisforum-um480xt-efi",
+      "title_en": "Minisforum UM480XT",
+      "folder": "Minisforum-UM480XT",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "台式机/AMD/铭凡MinisForum/UM560XT",
+      "slug": "minisforum-um560xt-efi",
+      "title_en": "Minisforum UM560XT Mini PC",
+      "folder": "Minisforum-UM560XT-Mini-PC",
+      "version": "1.0.8"
+    }
+  ]
+}
