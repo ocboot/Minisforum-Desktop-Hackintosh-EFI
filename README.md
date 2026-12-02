@@ -17,10 +17,10 @@
 
 ## Supported Models
 
-- **Minisforum BD790i ITX Motherboard** — [EFI Download](https://github.com/ocboot/Minisforum-Desktop-Hackintosh-EFI/releases/download/latest/Minisforum-BD790i-ITX-Motherboard-EFI.7z) · [Details](https://ocboot.com/minisforum-bd790i-efi/)
-- **Minisforum Neptune HX90G Mini PC** — [EFI Download](https://github.com/ocboot/Minisforum-Desktop-Hackintosh-EFI/releases/download/latest/Minisforum-Neptune-HX90G-Mini-PC-EFI.7z) · [Details](https://ocboot.com/minisforum-neptune-hx90g-efi/)
-- **Minisforum UM480XT** — [EFI Download](https://github.com/ocboot/Minisforum-Desktop-Hackintosh-EFI/releases/download/latest/Minisforum-UM480XT-EFI.7z) · [Details](https://ocboot.com/minisforum-um480xt-efi/)
-- **Minisforum UM560XT Mini PC** — [EFI Download](https://github.com/ocboot/Minisforum-Desktop-Hackintosh-EFI/releases/download/latest/Minisforum-UM560XT-Mini-PC-EFI.7z) · [Details](https://ocboot.com/minisforum-um560xt-efi/)
+- **Minisforum BD790i ITX Motherboard** — [EFI Download](https://github.com/ocboot/Minisforum-Desktop-Hackintosh-EFI/releases/download/latest/Minisforum-BD790i-ITX-Motherboard-EFI.7z) · [Details](https://ocboot.com/minisforum-bd790i-hackintosh-efi/)
+- **Minisforum Neptune HX90G Mini PC** — [EFI Download](https://github.com/ocboot/Minisforum-Desktop-Hackintosh-EFI/releases/download/latest/Minisforum-Neptune-HX90G-Mini-PC-EFI.7z) · [Details](https://ocboot.com/minisforum-neptune-hx90g-hackintosh-efi/)
+- **Minisforum UM480XT** — [EFI Download](https://github.com/ocboot/Minisforum-Desktop-Hackintosh-EFI/releases/download/latest/Minisforum-UM480XT-EFI.7z) · [Details](https://ocboot.com/minisforum-um480xt-hackintosh-efi/)
+- **Minisforum UM560XT Mini PC** — [EFI Download](https://github.com/ocboot/Minisforum-Desktop-Hackintosh-EFI/releases/download/latest/Minisforum-UM560XT-Mini-PC-EFI.7z) · [Details](https://ocboot.com/minisforum-um560xt-hackintosh-efi/)
 
 ## Installation Guide
 
