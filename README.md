@@ -1,38 +1,37 @@
-# Minisforum Desktop — OpenCore Hackintosh EFI
+<p align="center">
+  <img src="./cover.webp" alt="Minisforum Desktop Hackintosh EFI" width="720" />
+</p>
 
-[![OpenCore](https://img.shields.io/badge/OpenCore-1.0.8-blue.svg)](https://github.com/acidanthera/OpenCorePkg) [![Platform](https://img.shields.io/badge/Platform-AMD-lightgrey.svg)](https://ocboot.com) [![Models](https://img.shields.io/badge/Models-4-green.svg)](https://ocboot.com)
+<h1 align="center">Minisforum Desktop — OpenCore EFI</h1>
 
-<!-- Optional: place banner.webp in this _github/ folder and uncomment the line below -->
-<!-- ![Banner](./banner.webp) -->
+<p align="center">
+  <a href="https://github.com/acidanthera/OpenCorePkg"><img src="https://img.shields.io/badge/OpenCore-1.0.8-blue.svg" alt="OpenCore 1.0.8" /></a>
+  <img src="https://img.shields.io/badge/Platform-AMD-lightgrey.svg" alt="AMD" />
+  <a href="https://ocboot.com"><img src="https://img.shields.io/badge/Website-ocboot.com-green.svg" alt="ocboot.com" /></a>
+</p>
 
-Tested OpenCore **1.0.8** EFI configurations for **Minisforum Desktop** (Desktop, AMD).
-All configurations are maintained and updated at **[ocboot.com](https://ocboot.com)**.
+<p align="center">
+  OpenCore EFI configurations for <strong>Minisforum Desktop</strong> (Desktop, AMD).<br />
+  Full hardware specs, BIOS notes, and installation guides are available on <a href="https://ocboot.com">ocboot.com</a>.
+</p>
 
 ## Supported Models
 
-| Model | CPU | GPU | Verified macOS | Download |
-|---|---|---|---|---|
-| **Minisforum BD790i ITX Motherboard** | - | - | macOS | [Download 7z](https://github.com/ocboot/Minisforum-Desktop-Hackintosh-EFI/releases/download/latest/Minisforum-BD790i-ITX-Motherboard-EFI.7z) · [Details](https://ocboot.com/minisforum-bd790i-efi/) |
-| **Minisforum Neptune HX90G Mini PC** | - | - | macOS | [Download 7z](https://github.com/ocboot/Minisforum-Desktop-Hackintosh-EFI/releases/download/latest/Minisforum-Neptune-HX90G-Mini-PC-EFI.7z) · [Details](https://ocboot.com/minisforum-neptune-hx90g-efi/) |
-| **Minisforum UM480XT** | - | - | macOS | [Download 7z](https://github.com/ocboot/Minisforum-Desktop-Hackintosh-EFI/releases/download/latest/Minisforum-UM480XT-EFI.7z) · [Details](https://ocboot.com/minisforum-um480xt-efi/) |
-| **Minisforum UM560XT Mini PC** | - | - | macOS | [Download 7z](https://github.com/ocboot/Minisforum-Desktop-Hackintosh-EFI/releases/download/latest/Minisforum-UM560XT-Mini-PC-EFI.7z) · [Details](https://ocboot.com/minisforum-um560xt-efi/) |
+- **Minisforum BD790i ITX Motherboard** — [EFI Download](https://github.com/ocboot/Minisforum-Desktop-Hackintosh-EFI/releases/download/latest/Minisforum-BD790i-ITX-Motherboard-EFI.7z) · [Details](https://ocboot.com/minisforum-bd790i-efi/)
+- **Minisforum Neptune HX90G Mini PC** — [EFI Download](https://github.com/ocboot/Minisforum-Desktop-Hackintosh-EFI/releases/download/latest/Minisforum-Neptune-HX90G-Mini-PC-EFI.7z) · [Details](https://ocboot.com/minisforum-neptune-hx90g-efi/)
+- **Minisforum UM480XT** — [EFI Download](https://github.com/ocboot/Minisforum-Desktop-Hackintosh-EFI/releases/download/latest/Minisforum-UM480XT-EFI.7z) · [Details](https://ocboot.com/minisforum-um480xt-efi/)
+- **Minisforum UM560XT Mini PC** — [EFI Download](https://github.com/ocboot/Minisforum-Desktop-Hackintosh-EFI/releases/download/latest/Minisforum-UM560XT-Mini-PC-EFI.7z) · [Details](https://ocboot.com/minisforum-um560xt-efi/)
 
-## Model Notes & BIOS Settings
+## Installation Guide
 
-### Minisforum BD790i ITX Motherboard
+- Follow the official **[Dortania OpenCore Install Guide](https://dortania.github.io/OpenCore-Install-Guide/)** for USB creation, BIOS configuration, and macOS installation.
+- Remember to generate your own unique SMBIOS (`PlatformInfo -> Generic`) before booting (serial numbers are intentionally cleared).
 
-Note: A native/OOB AMD dGPU is required for installation; CPU iGPU-only configurations are not supported.
+## Disclaimer
 
-### Minisforum UM480XT
-
-AMD iGPU Hackintosh build. Although macOS Monterey is an older release, it is very stable and avoids the Bluetooth issues seen on Ventura 13. Tested with all features and benchmarks working normally.
+- Shared for **free** for personal learning and technical exchange only. Reselling is strictly prohibited.
+- Always back up important data before modifying your EFI or installing macOS.
 
 ---
 
-## Usage
-
-1. Download the `.7z` archive for your exact model from the **[Releases](https://github.com/ocboot/Minisforum-Desktop-Hackintosh-EFI/releases)** page.
-2. Generate your own unique SMBIOS (`PlatformInfo -> Generic`) using GenSMBIOS before booting (serial numbers are intentionally cleared).
-3. Refer to the model-specific notes above for BIOS configuration.
-
-Maintained by **[OCBoot](https://ocboot.com)**.
+<p align="center">Maintained by <a href="https://ocboot.com"><strong>OCBoot</strong></a></p>

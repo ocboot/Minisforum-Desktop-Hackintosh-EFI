@@ -4,7 +4,7 @@
   "platform": "AMD",
   "device_type": "Desktop",
   "display_name": "Minisforum Desktop",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for Minisforum Desktop (4 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for Minisforum Desktop Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
